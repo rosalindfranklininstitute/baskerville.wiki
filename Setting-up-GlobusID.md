@@ -1,5 +1,3 @@
-# Setting up GlobusID
-
 ## 1. Go to globusid.org and click "Sign Up"
 
 | 1. |
