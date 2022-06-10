@@ -18,7 +18,7 @@ In general there are at least 5 accounts involved in setting up Globus connectiv
 
 ---
 
-In this document we will assume you have been issued an STFC (or RFI) FedID account, and a Baskerville FedID account, and have successfully logged into both accounts previously (such as logging into Guacamole, and SSH'ing into Baskerville). 
+In this wiki we will assume you have been issued an STFC (or RFI) FedID account, have a Baskerville FedID account, and have successfully logged into both accounts previously (such as logging into Guacamole, and SSH'ing into Baskerville). 
 
 We also assume you have created an ORCID account (ideally using your RFI email) and given this ORCID to the RFI AI team to be associated with your STFC FedID.
 
