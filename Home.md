@@ -25,7 +25,7 @@ We also assume you have created an ORCID account (ideally using your RFI email) 
 The next steps are then to:
 
 1. [Configure your GlobusID account, which is needed to allow your Baskerville credentials to be linked to Globus.](https://github.com/rosalindfranklininstitute/baskerville/wiki/1.-Setting-up-GlobusID-account)
-2. [Configure your ORCID Globus account, which is needed in order to access the RFI endpoint and is your primary Globus account.](https://github.com/rosalindfranklininstitute/baskerville/wiki/2.-Setting-up-ORCID-Globus-account)
+2. [Configure your ORCID Globus account, which your main Globus account and needed to access the RFI endpoint.](https://github.com/rosalindfranklininstitute/baskerville/wiki/2.-Setting-up-ORCID-Globus-account)
 3. [Link your GlobusID as a "Linked Identity" of your ORCID Globus account.](https://github.com/rosalindfranklininstitute/baskerville/wiki/3.-Link-GlobusID-to-ORCID-Globus-account)
 4. [Authorize your ORCID Globus account to access the RFI endpoint for the first time.](https://github.com/rosalindfranklininstitute/baskerville/wiki/4.-Authorize-ORCID-Globus-account-to-access-the-RFI-endpoint)
 5. [Authorize your ORCID Globus account to access the Baskerville endpoint for the first time.](https://github.com/rosalindfranklininstitute/baskerville/wiki/5.-Authorize-ORCID-Globus-account-to-access-the-Baskerville-endpoint)
