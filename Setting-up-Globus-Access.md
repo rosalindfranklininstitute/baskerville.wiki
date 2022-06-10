@@ -355,22 +355,49 @@ Then the next steps described in this document are then to:
 
 ---
 
-### 6. Navigate to your "user" Ceph FS directory
+### 9. Enter your Baskerville credentials again if prompted to.
 
-- Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint. Every user has permissions to access their own directory.
+- You may be asked to enter your Baskerville credentials again to complete this initial connection to the endpoint.
+- You will need to use your authenticator app (such as Google Authenticator) to generate an OTP code.
 
-| 6. |
+| 9. |
 |----------------------------------------------------------------------------------------------------------------|
-| ![image](https://user-images.githubusercontent.com/1933494/173104603-b0159109-12f2-4ef3-ab00-70a2bd59d1b5.png) |
+| ![image](https://user-images.githubusercontent.com/1933494/173109143-79bcfb5c-bfad-469d-9095-e03885bf63f2.png) |
 
 ---
 
-### 7. Bookmark your "user" Ceph FS directory in Globus for easy future access.
+### 10. You should now be connected to your home directory on the Baskerville endpoint.
 
-- Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint.
+- The default directory on the Baskerville endpoint is your Baskerville home directory `/bask/homes/<initial>/<baskerville-fedid>`.
+- The initial is the first character of your Baskerville FedID.
+- Home directories on Baskerville only have a 20GB file limit.
+- Only use your home directory for user specific config files and keys.
+- For large data storage and storing the code and containers for jobs, use your project storage directories that have larger quotas.
+
+| 10. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173113028-6fe4327a-34d3-4de7-8956-7aad0ee25057.png) |
+
+---
+
+### 11. Navigate to your Baskerville "project" directory
+
+- Navigate to the `/bask/projects/<initial>/<project-name>` directory of the Baskerville endpoint.
+- The initial is the first character of the project name.
+
+| 11. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173112008-aff3305b-25c9-44fb-a2e8-0f98e6b52ba3.png) |
+
+---
+
+### 12. Bookmark your Baskerville "project" directory in Globus for easy future access.
+
+- Navigate to the `/bask/projects/<initial>/<project-name>` directory of the Baskerville endpoint.
+- The initial is the first character of the project name.
 - Click the bookmark "banner" icon on the right side of the screen. It will turn from white to orange when you click it.
 - Name the bookmark something meaningful so you can keep track of it. A good naming convention is simply to append the directory path to the name of the endpoint.  
 
-| 7. |
+| 12. |
 |----------------------------------------------------------------------------------------------------------------|
-| ![image](https://user-images.githubusercontent.com/1933494/173105644-7930d4ad-3290-4501-b341-4ac49ff8938d.png) |
+| ![image](https://user-images.githubusercontent.com/1933494/173112732-cdc065f6-5f96-4500-bcf7-5f30b3c252cf.png) |
