@@ -14,3 +14,41 @@ In general there are at least 4 accounts involved in setting up Globus connectiv
 | Baskerville FedID | Baskerville FedID and password that you use to log into Baskerville over SSH. <br/>This account is also associated with an authenticator app (such as Google Authenticator).    |
 | GlobusID          | globusid.org account that is necessary in order to bind your Baskerville FedID credentials to your Globus ORCID account. <br/>Ideally this account uses your RFI email address. |
 | ORCID             | orcid.org account that is your primary account for logging into Globus. <br/>Ideally this account uses your RFI email address.                                                  |
+
+---
+
+## Setting up GlobusID
+
+Assuming you have been issued an STFC (or RFI) FedID account, and a Baskerville FedID account, and have successfully logged into both accounts previously (such as logging into Guacamole, and SSH'ing into Baskerville). Then the next step is to configure your GlobusID account, which is needed in order for you Baskerville credentials to be used to access the Baskerville Globus endpoint.
+
+---
+
+### 1. Go to globusid.org and click "Sign Up"
+
+| 1. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173078357-2bc1c1e7-05ec-467b-8978-c67d64244077.png) |
+
+---
+
+### 2. Enter your details. 
+
+- For "username" use your full name without any spaces or special characters.
+- Use a strong random password that is unique to this account.
+- Use your RFI email address.
+- Select "non-profit research or educational purposes"
+- Use "Rosalind Franklin Institute" for Organization.
+
+| 2. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173079133-738c3667-4275-4c21-aa57-f40dd98a4d63.png) |
+
+---
+
+### 3. Enter the GlobusID email verification code. 
+
+- Activate your GlobusID account by getting the verification code that was sent to your RFI email address.
+
+| 3. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173080972-0047a422-67cc-42be-a307-5934f30c71cf.png) |
