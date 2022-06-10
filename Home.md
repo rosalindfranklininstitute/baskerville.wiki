@@ -22,7 +22,7 @@ In this wiki we will assume you have been issued an STFC (or RFI) FedID account,
 
 We also assume you have created an ORCID account (ideally using your RFI email) and given this ORCID to the RFI AI team to be associated with your STFC FedID.
 
-Then the next steps described in this document are then to:
+The next steps are then to:
 
 1. [Configure your GlobusID account, which is needed in order for you Baskerville credentials to be used to access the Baskerville Globus endpoint.](https://github.com/rosalindfranklininstitute/baskerville/wiki/1.-Setting-up-GlobusID-account)
 2. [Configure your ORCID Globus account, which is needed in order to access the RFI endpoint.](https://github.com/rosalindfranklininstitute/baskerville/wiki/2.-Setting-up-ORCID-Globus-account)
