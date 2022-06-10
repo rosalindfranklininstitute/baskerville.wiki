@@ -162,11 +162,35 @@ Then the next steps described in this document are then to:
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173092200-f7d400af-d6ed-4c27-bf26-7bbcd4de8786.png) |
 
+---
 
+### 7. You are now logged into Globus using your ORCID Globus account.
+
+| 7. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173093850-4ddc23ec-fde7-4008-846e-3211d43cc1f5.png) |
 
 ---
 
 ## Link GlobusID to ORCID Globus account
+
+### 1. Go to "Account" settings in Globus.
+
+- Make sure you are currently signed into Globus using your ORCID Globus account.
+
+| 1. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173093441-6886352f-e79f-4e30-8e6b-25f9239f8d52.png) |
+
+### 2. 
+
+- 
+
+| 2. |
+|----------------------------------------------------------------------------------------------------------------|
+|  |
+
+
 
 ---
 
