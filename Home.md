@@ -6,11 +6,12 @@ In order to access the RFI endpoints you must have a valid ORCID account, an ORC
 
 To access the Baskerville endpoints you must have a valid ORCID account, an ORCID Globus account, a GlobusID account linked to your ORCID Globus account, and you need to have your Baskerville FedID credentials and access to an authenticator app (such as Google Authenticator).
 
-In general there are at least 4 accounts involved in setting up Globus connectivity between RFI and Baskerville:
+In general there are at least 5 accounts involved in setting up Globus connectivity between RFI and Baskerville:
 
 | Account           | Description                                                                                                                                                                 |
 |-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ORCID             | orcid.org account that is your primary account for logging into Globus. <br/>Ideally this account uses your RFI email address.                                                  || STFC FedID        | STFC FedID and password that you use to log into Guacamole or your DI administrated laptop. <br/>This account can also be an RFI issued FedID if you don't have an STFC FedID. |
+| ORCID             | orcid.org account that is your primary account for logging into Globus. <br/>Ideally this account uses your RFI email address.                                                  |
+| STFC FedID        | STFC FedID and password that you use to log into Guacamole or your DI administrated laptop. <br/>This account can also be an RFI issued FedID if you don't have an STFC FedID. |
 | Baskerville FedID | Baskerville FedID and password that you use to log into Baskerville over SSH. <br/>This account is also associated with an authenticator app (such as Google Authenticator).    |
 | GlobusID          | globusid.org account that is necessary in order to bind your Baskerville FedID credentials to your Globus ORCID account. <br/>Ideally this account uses your RFI email address. |
 | ORCID Globus      | globus.org account that uses your ORCID account to sign in. |
