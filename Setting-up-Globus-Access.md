@@ -376,7 +376,7 @@ Then the next steps described in this document are then to:
 
 | 10. |
 |----------------------------------------------------------------------------------------------------------------|
-| ![image](https://user-images.githubusercontent.com/1933494/173113028-6fe4327a-34d3-4de7-8956-7aad0ee25057.png) |
+| ![image](https://user-images.githubusercontent.com/1933494/173113922-7442897a-7424-41d3-824f-1dbc7a80d4d1.png) |
 
 ---
 
