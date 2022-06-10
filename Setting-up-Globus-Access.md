@@ -249,6 +249,14 @@ Then the next steps described in this document are then to:
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173100698-8f73b46b-98aa-4340-9012-d84613007fbc.png) |
 
+---
+
+### 5. Click "Allow" to allow your ORCID Globus account to access the RFI Ceph FS endpoint using your STFC FedID credentials.
+
+| 5. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173102381-47e6591c-fbd3-422a-a3e2-2332894de3e3.png) |
+
 
 ---
 
