@@ -124,6 +124,33 @@ Then the next steps described in this document are then to:
 
 ---
 
+### 3. Authorize your ORCID account to be used by Globus.
+
+| 3. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173090518-8e108432-32fe-4e95-9acc-92bbf699390e.png) |
+
+---
+
+### 3. Authorize your ORCID account to be used by Globus.
+
+| 3. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173090518-8e108432-32fe-4e95-9acc-92bbf699390e.png) |
+
+---
+
+### 4. Click "Continue" to activate your ORCID Globus account.
+
+- Do **not** click "Link to an existing account".
+
+| 4. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173090789-f4464aaf-3510-4ef7-b12d-14d03c754f00.png) |
+
+
+---
+
 ## Link GlobusID to ORCID Globus account
 
 ---
