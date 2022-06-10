@@ -63,6 +63,46 @@ Then the next steps described in this document are then to:
 
 ---
 
+### 4. Click "Continue" to activate your GlobusID account.
+
+- Do **not** click "Link to an existing account".
+
+| 4. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173084162-9f82059c-c4ef-4e5c-b981-0315be9b51f1.png) |
+
+---
+
+### 5. Click "Allow" to allow Globus to use your GlobusID account.
+
+| 5. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173084836-36349fd5-5e3d-4a8c-af43-32a45a81f260.png) |
+
+---
+
+### 6. Logout of Globus.
+
+- You are currently logged into Globus using your GlobusID account. 
+- Now you need to logout so that we can log back in using your ORCID Globus account.
+- Click "Logout" on the left-hand menu.
+
+| 6. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173085702-8dee2222-ee74-4386-8d48-ba3b833cf2fe.png) |
+
+---
+
+### 7. Click "Log Out" to confirm you want to logout of your GlobusID account.
+
+| 7. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173086814-d11d8ecf-fd1b-4dd8-98ea-41f4690fc88e.png) |
+
+
+
+---
+
 ## Setting up ORCID Globus
 
 ---
