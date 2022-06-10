@@ -261,7 +261,7 @@ Then the next steps described in this document are then to:
 
 ### 6. Navigate to your "user" Ceph FS directory
 
-- Navigate to the `/users/<fedid>` directory of the RFI Ceph FS endpoint. Every user has permissions to access their own directory.
+- Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint. Every user has permissions to access their own directory.
 
 | 6. |
 |----------------------------------------------------------------------------------------------------------------|
@@ -271,7 +271,7 @@ Then the next steps described in this document are then to:
 
 ### 7. Bookmark your "user" Ceph FS directory in Globus for easy future access.
 
-- Navigate to the `/users/<fedid>` directory of the RFI Ceph FS endpoint.
+- Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint.
 - Click the bookmark "banner" icon on the right side of the screen. It will turn from white to orange when you click it.
 - Name the bookmark something meaningful so you can keep track of it. A good naming convention is simply to append the directory path to the name of the endpoint.  
 
@@ -290,3 +290,87 @@ Then the next steps described in this document are then to:
 | 1. |
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173097628-aa683b6e-a34b-4070-9b2a-95e76ff97764.png) |
+
+---
+
+### 2. Search for "Baskerville" to filter for the endpoint.
+
+- Select the "Baskerville Tier2 System" enspoint.
+
+| 2. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173108610-95a60434-798d-4e56-8d81-5fb438006ca1.png) |
+
+---
+
+### 3. Click "Continue" to authorize your ORCID Globus account to use your Baskerville FedID credentials to access the endpoint.
+
+| 3. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173108709-be5f8b23-12b3-4a3c-9a1d-d791ed85d6ff.png) |
+
+---
+
+### 4. Click the link to add your Baskerville credentials to your ORCID Globus account.
+
+| 4. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173108878-546e38b6-736f-4e0b-9d79-0af1fb6a030e.png) |
+
+---
+
+### 5. Enter your Baskerville credentials.
+
+- You will need to use your authenticator app (such as Google Authenticator) to generate an OTP code.
+
+| 5. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173109143-79bcfb5c-bfad-469d-9095-e03885bf63f2.png) |
+
+---
+
+### 6. Click "Allow" to allow your ORCID Globus account to access the Baskerville endpoint using your credentials.
+
+| 6. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173109401-19a3bb80-e038-4446-82c0-0b54798105f2.png) |
+
+---
+
+### 7. Click "Continue" to access the Baskerville endpoint.
+
+| 7. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173109677-80e3992f-6ec2-46b2-baa5-7cacd1c8c752.png) |
+
+---
+
+### 8. Click the link for your Baskerville credentials to use them to access the Baskerville endpoint.
+
+- If you have multiple credentials listed choose the one that begins with your Baskerville FedID.
+
+| 8. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173110498-beb8eaad-0b37-440d-986e-0d4057cd4145.png) |
+
+---
+
+### 6. Navigate to your "user" Ceph FS directory
+
+- Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint. Every user has permissions to access their own directory.
+
+| 6. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173104603-b0159109-12f2-4ef3-ab00-70a2bd59d1b5.png) |
+
+---
+
+### 7. Bookmark your "user" Ceph FS directory in Globus for easy future access.
+
+- Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint.
+- Click the bookmark "banner" icon on the right side of the screen. It will turn from white to orange when you click it.
+- Name the bookmark something meaningful so you can keep track of it. A good naming convention is simply to append the directory path to the name of the endpoint.  
+
+| 7. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173105644-7930d4ad-3290-4501-b341-4ac49ff8938d.png) |
