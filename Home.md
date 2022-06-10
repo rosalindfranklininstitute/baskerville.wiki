@@ -24,8 +24,8 @@ We also assume you have created an ORCID account (ideally using your RFI email) 
 
 Then the next steps described in this document are then to:
 
-- [Configure your GlobusID account, which is needed in order for you Baskerville credentials to be used to access the Baskerville Globus endpoint.](https://github.com/rosalindfranklininstitute/baskerville/wiki/1.-Setting-up-GlobusID-account)
-- [Configure your ORCID Globus account, which is needed in order to access the RFI endpoint.](https://github.com/rosalindfranklininstitute/baskerville/wiki/2.-Setting-up-ORCID-Globus-account)
-- [Link your GlobusID as a "Linked Identity" of your ORCID Globus account.](https://github.com/rosalindfranklininstitute/baskerville/wiki/3.-Link-GlobusID-to-ORCID-Globus-account)
-- [Authorize your ORCID Globus account to access the RFI endpoint for the first time.](https://github.com/rosalindfranklininstitute/baskerville/wiki/4.-Authorize-ORCID-Globus-account-to-access-the-RFI-endpoint)
-- [Authorize your ORCID Globus account to access the Baskerville endpoint for the first time.](https://github.com/rosalindfranklininstitute/baskerville/wiki/5.-Authorize-ORCID-Globus-account-to-access-the-Baskerville-endpoint)
+1. [Configure your GlobusID account, which is needed in order for you Baskerville credentials to be used to access the Baskerville Globus endpoint.](https://github.com/rosalindfranklininstitute/baskerville/wiki/1.-Setting-up-GlobusID-account)
+2. [Configure your ORCID Globus account, which is needed in order to access the RFI endpoint.](https://github.com/rosalindfranklininstitute/baskerville/wiki/2.-Setting-up-ORCID-Globus-account)
+3. [Link your GlobusID as a "Linked Identity" of your ORCID Globus account.](https://github.com/rosalindfranklininstitute/baskerville/wiki/3.-Link-GlobusID-to-ORCID-Globus-account)
+4. [Authorize your ORCID Globus account to access the RFI endpoint for the first time.](https://github.com/rosalindfranklininstitute/baskerville/wiki/4.-Authorize-ORCID-Globus-account-to-access-the-RFI-endpoint)
+5. [Authorize your ORCID Globus account to access the Baskerville endpoint for the first time.](https://github.com/rosalindfranklininstitute/baskerville/wiki/5.-Authorize-ORCID-Globus-account-to-access-the-Baskerville-endpoint)
