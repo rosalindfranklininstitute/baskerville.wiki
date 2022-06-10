@@ -211,11 +211,11 @@ Then the next steps described in this document are then to:
 
 ---
 
-### 3. 
+### 5. From the "File Manager" page click on the "Collection" search bar.
 
-| 3. |
+| 5. |
 |----------------------------------------------------------------------------------------------------------------|
-|  |
+| ![image](https://user-images.githubusercontent.com/1933494/173097628-aa683b6e-a34b-4070-9b2a-95e76ff97764.png) |
 
 ---
 
