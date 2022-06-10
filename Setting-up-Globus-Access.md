@@ -99,11 +99,26 @@ Then the next steps described in this document are then to:
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173086814-d11d8ecf-fd1b-4dd8-98ea-41f4690fc88e.png) |
 
-
-
 ---
 
 ## Setting up ORCID Globus
+
+### 1. Go to globus.org and click "Sign In with ORCID"
+
+| 1. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173087394-c30825ea-6021-4fac-84da-481e5aa2fa82.png) |
+
+---
+
+### 2. Login to Globus using your ORCID account.
+
+- Use the ORCID account that you have already registered with the RFI AI team.
+- Ideally this ORCID account should be associated with your RFI email address.
+
+| 2. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173088031-0deffb2f-b601-4658-8b93-5c3a55ea3365.png) |
 
 ---
 
