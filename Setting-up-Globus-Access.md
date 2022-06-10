@@ -132,14 +132,6 @@ Then the next steps described in this document are then to:
 
 ---
 
-### 3. Authorize your ORCID account to be used by Globus.
-
-| 3. |
-|----------------------------------------------------------------------------------------------------------------|
-| ![image](https://user-images.githubusercontent.com/1933494/173090518-8e108432-32fe-4e95-9acc-92bbf699390e.png) |
-
----
-
 ### 4. Click "Continue" to activate your ORCID Globus account.
 
 - Do **not** click "Link to an existing account".
@@ -147,6 +139,29 @@ Then the next steps described in this document are then to:
 | 4. |
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173090789-f4464aaf-3510-4ef7-b12d-14d03c754f00.png) |
+
+---
+
+### 5. Enter your details. 
+
+- Use your RFI email address.
+- Use "Rosalind Franklin Institute" for Organization.
+- Select "non-profit research or educational purposes"
+- Check the box for agreeing to the TOS.
+- Do **not** check the box for e-mail marketing from Globus, you will still receive normal Globus notification emails.
+
+| 5. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173091300-b95c3dd9-cb73-4e1a-a98a-d2bbc5bf8f7c.png) |
+
+---
+
+### 6. Click "Allow" to allow Globus to use your ORCID Globus account.
+
+| 6. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173092200-f7d400af-d6ed-4c27-bf26-7bbcd4de8786.png) |
+
 
 
 ---
