@@ -211,16 +211,24 @@ Then the next steps described in this document are then to:
 
 ---
 
-### 5. From the "File Manager" page click on the "Collection" search bar.
+## Authorize ORCID Globus account to access the RFI endpoint
 
-| 5. |
+### 1. From the "File Manager" page click on the "Collection" search bar.
+
+- Make sure you are currently signed into Globus using your ORCID Globus account.
+
+| 1. |
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173097628-aa683b6e-a34b-4070-9b2a-95e76ff97764.png) |
 
 ---
 
-## Authorize ORCID Globus account to access the RFI endpoint
-
----
-
 ## Authorize ORCID Globus account to access the Baskerville endpoint
+
+### 1. From the "File Manager" page click on the "Collection" search bar.
+
+- Make sure you are currently signed into Globus using your ORCID Globus account.
+
+| 1. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173097628-aa683b6e-a34b-4070-9b2a-95e76ff97764.png) |
