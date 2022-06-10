@@ -259,23 +259,13 @@ Then the next steps described in this document are then to:
 
 ---
 
-### 6. Navigate to your "user" Ceph FS directory
-
-- Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint. Every user has permissions to access their own directory.
-
-| 6. |
-|----------------------------------------------------------------------------------------------------------------|
-| ![image](https://user-images.githubusercontent.com/1933494/173104603-b0159109-12f2-4ef3-ab00-70a2bd59d1b5.png) |
-
----
-
-### 7. Bookmark your "user" Ceph FS directory in Globus for easy future access.
+### 6. Bookmark your "user" Ceph FS directory in Globus for easy future access.
 
 - Navigate to the `/users/<stfc-fedid>` directory of the RFI Ceph FS endpoint.
 - Click the bookmark "banner" icon on the right side of the screen. It will turn from white to orange when you click it.
 - Name the bookmark something meaningful so you can keep track of it. A good naming convention is simply to append the directory path to the name of the endpoint.  
 
-| 7. |
+| 6. |
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173105644-7930d4ad-3290-4501-b341-4ac49ff8938d.png) |
 
@@ -380,24 +370,14 @@ Then the next steps described in this document are then to:
 
 ---
 
-### 11. Navigate to your Baskerville "project" directory
-
-- Navigate to the `/bask/projects/<initial>/<project-name>` directory of the Baskerville endpoint.
-- The initial is the first character of the project name.
-
-| 11. |
-|----------------------------------------------------------------------------------------------------------------|
-| ![image](https://user-images.githubusercontent.com/1933494/173112008-aff3305b-25c9-44fb-a2e8-0f98e6b52ba3.png) |
-
----
-
-### 12. Bookmark your Baskerville "project" directory in Globus for easy future access.
+### 11. Bookmark your Baskerville "project" directory in Globus for easy future access.
 
 - Navigate to the `/bask/projects/<initial>/<project-name>` directory of the Baskerville endpoint.
 - The initial is the first character of the project name.
 - Click the bookmark "banner" icon on the right side of the screen. It will turn from white to orange when you click it.
 - Name the bookmark something meaningful so you can keep track of it. A good naming convention is simply to append the directory path to the name of the endpoint.  
+- If you have multiple Baskerville projects then add each project directory as a bookmark.
 
-| 12. |
+| 11. |
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173112732-cdc065f6-5f96-4500-bcf7-5f30b3c252cf.png) |
