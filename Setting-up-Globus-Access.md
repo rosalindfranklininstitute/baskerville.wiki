@@ -257,6 +257,27 @@ Then the next steps described in this document are then to:
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173102381-47e6591c-fbd3-422a-a3e2-2332894de3e3.png) |
 
+---
+
+### 6. Navigate to your "user" Ceph FS directory
+
+- Navigate to the `/users/<fedid>` directory of the RFI Ceph FS endpoint. Every user has permissions to access their own directory.
+
+| 6. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173104603-b0159109-12f2-4ef3-ab00-70a2bd59d1b5.png) |
+
+---
+
+### 7. Bookmark your "user" Ceph FS directory in Globus for easy future access.
+
+- Navigate to the `/users/<fedid>` directory of the RFI Ceph FS endpoint.
+- Click the bookmark "banner" icon on the right side of the screen. It will turn from white to orange when you click it.
+- Name the bookmark something meaningful so you can keep track of it. A good naming convention is simply to append the directory path to the name of the endpoint.  
+
+| 7. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173105644-7930d4ad-3290-4501-b341-4ac49ff8938d.png) |
 
 ---
 
