@@ -223,6 +223,35 @@ Then the next steps described in this document are then to:
 
 ---
 
+### 2. Search for "Rosalind Franklin" to filter for the RFI endpoints.
+
+- Select the "Rosalind Franklin Institute (RFI) CephFS access" enspoint.
+
+| 2. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173098472-153ae955-798a-480e-9f6e-4b0a2e6b0025.png) |
+
+---
+
+### 3. Click "Continue" to authorize your ORCID Globus account to use your STFC FedID credentials to access the endpoint.
+
+| 3. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173100301-9d937cf6-96c8-4a85-9844-6a2cc5c19ec7.png) |
+
+---
+
+### 4. If you see the following error your ORCID and STFC FedID are not associated.
+
+- Contact the RFI AI team with your ORCID and STFC FedID.
+
+| 4. |
+|----------------------------------------------------------------------------------------------------------------|
+| ![image](https://user-images.githubusercontent.com/1933494/173100698-8f73b46b-98aa-4340-9012-d84613007fbc.png) |
+
+
+---
+
 ## Authorize ORCID Globus account to access the Baskerville endpoint
 
 ### 1. From the "File Manager" page click on the "Collection" search bar.
