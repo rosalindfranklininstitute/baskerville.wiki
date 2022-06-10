@@ -17,11 +17,19 @@ In general there are at least 4 accounts involved in setting up Globus connectiv
 
 ---
 
-## Setting up GlobusID
+In this document we will assume you have been issued an STFC (or RFI) FedID account, and a Baskerville FedID account, and have successfully logged into both accounts previously (such as logging into Guacamole, and SSH'ing into Baskerville). 
 
-Assuming you have been issued an STFC (or RFI) FedID account, and a Baskerville FedID account, and have successfully logged into both accounts previously (such as logging into Guacamole, and SSH'ing into Baskerville). Then the next step is to configure your GlobusID account, which is needed in order for you Baskerville credentials to be used to access the Baskerville Globus endpoint.
+Then the next steps described in this document are then to:
+
+- [Configure your GlobusID account, which is needed in order for you Baskerville credentials to be used to access the Baskerville Globus endpoint.](#setting-up-globusid)
+- [Configure your ORCID Globus account, which is needed in order to access the RFI endpoint.](#setting-up-orcid-globus)
+- [Link your GlobusID as a "Linked Identity" of your ORCID Globus account.](#link-globusid-to-orcid-globus-account)
+- [Authorize your ORCID Globus account to access the RFI endpoint for the first time.](#authorize-orcid-globus-account-to-access-the-rfi-endpoint)
+- [Authorize your ORCID Globus account to access the Baskerville endpoint for the first time.](#authorize-orcid-globus-account-to-access-the-rfi-endpoint)
 
 ---
+
+## Setting up GlobusID
 
 ### 1. Go to globusid.org and click "Sign Up"
 
@@ -52,3 +60,19 @@ Assuming you have been issued an STFC (or RFI) FedID account, and a Baskerville 
 | 3. |
 |----------------------------------------------------------------------------------------------------------------|
 | ![image](https://user-images.githubusercontent.com/1933494/173080972-0047a422-67cc-42be-a307-5934f30c71cf.png) |
+
+---
+
+## Setting up ORCID Globus
+
+---
+
+## Link GlobusID to ORCID Globus account
+
+---
+
+## Authorize ORCID Globus account to access the RFI endpoint
+
+---
+
+## Authorize ORCID Globus account to access the Baskerville endpoint
